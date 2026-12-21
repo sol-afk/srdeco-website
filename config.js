@@ -30,7 +30,7 @@ window.SITE = {
     screen: "[X]",                // pieces per design, screen printing
     embroidery: "[X]"             // pieces per design, embroidery
   },
-  maxColors: "[X]",               // max screen colors per location
+  maxColors: "12",               // max screen colors per location
 
   // Receiving
   receiving: {
