@@ -39,12 +39,9 @@
 
 <section id="quote">
   <div class="wrap">
-    <form class="quote" action="https://formsubmit.co/sales@srdeco.com" method="POST">
+    <form class="quote" action="https://formspree.io/f/moewkppg" method="POST">
       <input type="hidden" name="_subject" value="Contract pricing request from srdeco.com">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://srdeco.com/contact.html?sent=1#quote">
-      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="quote-ok" hidden>Thanks. Your request is in. We'll get back to you within one business day.</div>
       <p class="quote-line">Hi, this is
         <label><span>Company name</span><input name="Company" required placeholder="Company name" autocomplete="organization"></label>
@@ -129,6 +126,19 @@
 
 <script src="config.js"></script>
 <script src="site.js"></script>
-<script>if(location.search.includes("sent=1")){var o=document.querySelector(".quote-ok");if(o)o.hidden=false;}</script>
+<script>
+(function(){
+  var f=document.querySelector('.quote'); if(!f) return;
+  var ok=f.querySelector('.quote-ok'), btn=f.querySelector('button[type=submit]');
+  f.addEventListener('submit', function(e){
+    e.preventDefault(); btn.disabled=true; btn.textContent='Sending…';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}})
+      .then(function(r){ if(!r.ok) throw 0; f.reset(); ok.hidden=false; ok.className='quote-ok';
+        ok.textContent="Thanks. Your request is in. We'll get back to you within one business day."; btn.textContent='Sent'; ok.scrollIntoView({block:'center'}); })
+      .catch(function(){ ok.hidden=false; ok.className='quote-ok quote-err';
+        ok.textContent='Something went wrong. Please call (973) 732-4671 or email sales@srdeco.com.'; btn.disabled=false; btn.textContent='Send'; });
+  });
+})();
+</script>
 </body>
 </html>
