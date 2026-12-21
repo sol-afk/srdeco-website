@@ -16,7 +16,7 @@ window.SITE = {
   stats: {
     presses: "3",                 // automatic presses
     heads: "20",                  // embroidery heads
-    turnaroundDays: "[X]",        // standard turnaround, in business days
+    turnaroundDays: "5–10",        // standard turnaround, in business days
     location: "Newark, NJ"
   },
 
