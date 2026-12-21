@@ -15,7 +15,7 @@ window.SITE = {
   // Stat bar under the hero
   stats: {
     presses: "3",                 // automatic presses
-    heads: "20",                  // embroidery heads
+    heads: "36+",                  // embroidery heads
     turnaroundDays: "5–10",        // standard turnaround, in business days
     location: "Newark, NJ"
   },
