@@ -269,7 +269,7 @@ td.ph { display: table-cell; }
 table.price td.ph { background: #fffbe0 !important; color: #8a7400 !important; }
 .badge img { max-width: 45%; height: auto; max-height: 36px; object-fit: contain; flex: 0 1 auto; }
 @media (max-width: 760px) { .badge { gap: 14px; padding: 14px 16px; } .badge b { font-size: 17px; padding-left: 14px; } .badge img { max-width: 50%; } }
-html, body { overflow-x: hidden; }
+html, body { overflow-x: clip; }
 @media (max-width: 900px) { .cap figure, .svc-wrap figure { min-height: 0; width: 100%; aspect-ratio: 16 / 10; } }
 
 /* Logo lockup */
