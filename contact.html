@@ -42,7 +42,7 @@
     <form class="quote" action="https://formspree.io/f/moewkppg" method="POST">
       <input type="hidden" name="_subject" value="New contract pricing request - srdeco.com">
       <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="quote-ok" hidden>Thanks. Your request is in. We'll get back to you within one business day.</div>
+      <div class="quote-ok" hidden>Thanks. Your request is in. We'll be back with you very shortly.</div>
       <p class="quote-line">Hi, this is
         <label><span>Your name</span><input name="Name" required placeholder="Your name" autocomplete="name"></label>
         from
@@ -136,7 +136,7 @@
     e.preventDefault(); btn.disabled=true; btn.textContent='Sending…';
     fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}})
       .then(function(r){ if(!r.ok) throw 0; f.reset(); ok.hidden=false; ok.className='quote-ok';
-        ok.textContent="Thanks. Your request is in. We'll get back to you within one business day."; btn.textContent='Sent'; ok.scrollIntoView({block:'center'}); })
+        ok.textContent="Thanks. Your request is in. We'll be back with you very shortly."; btn.textContent='Sent'; ok.scrollIntoView({block:'center'}); })
       .catch(function(){ ok.hidden=false; ok.className='quote-ok quote-err';
         ok.textContent='Something went wrong. Please call (973) 732-4671 or email sales@srdeco.com.'; btn.disabled=false; btn.textContent='Send'; });
   });
