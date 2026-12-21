@@ -132,10 +132,17 @@
 (function(){
   var f=document.querySelector('.quote'); if(!f) return;
   var ok=f.querySelector('.quote-ok'), btn=f.querySelector('button[type=submit]');
+  var loaded=Date.now(), WAIT=5*60*1000;
+  function note(cls,msg){ ok.hidden=false; ok.className=cls; ok.textContent=msg; }
   f.addEventListener('submit', function(e){
-    e.preventDefault(); btn.disabled=true; btn.textContent='Sending…';
+    e.preventDefault();
+    if (f._gotcha && f._gotcha.value) return;
+    if (Date.now()-loaded < 3000) { note('quote-ok quote-err','Please take a moment to check your details, then hit Send again.'); return; }
+    var last=+(localStorage.getItem('srdecoQuoteSent')||0);
+    if (Date.now()-last < WAIT) { note('quote-ok','We already have your request. To add something, call (973) 732-4671 or email sales@srdeco.com.'); return; }
+    btn.disabled=true; btn.textContent='Sending…';
     fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}})
-      .then(function(r){ if(!r.ok) throw 0; f.reset(); ok.hidden=false; ok.className='quote-ok';
+      .then(function(r){ if(!r.ok) throw 0; localStorage.setItem('srdecoQuoteSent',Date.now()); f.reset(); ok.hidden=false; ok.className='quote-ok';
         ok.textContent="Thanks. Your request is in. We'll be back with you very shortly."; btn.textContent='Sent'; ok.scrollIntoView({block:'center'}); })
       .catch(function(){ ok.hidden=false; ok.className='quote-ok quote-err';
         ok.textContent='Something went wrong. Please call (973) 732-4671 or email sales@srdeco.com.'; btn.disabled=false; btn.textContent='Send'; });
