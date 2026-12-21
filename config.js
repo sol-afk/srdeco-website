@@ -10,7 +10,7 @@
 window.SITE = {
   phone: "(973) 732-4671",
   email: "sales@srdeco.com",
-  hours: "[Mon–Fri 8am–5pm]",
+  hours: "Mon–Fri 9am–5:30pm",
 
   // Stat bar under the hero
   stats: {
@@ -34,7 +34,7 @@ window.SITE = {
 
   // Receiving
   receiving: {
-    dockHours: "[Mon–Fri 8am–4pm]",
+    dockHours: "Mon–Fri 9:30am–4:30pm",
     countWithin: "[1]",           // business days to count & report
     overs: "[Overs/spoilage policy: e.g. up to X% of blanks may be used for setup. Please send X% overs.]",
     misprints: "[Misprint policy: who replaces garments damaged in production.]"
