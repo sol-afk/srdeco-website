@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>S&amp;R Decorators – Contract Screen Printing &amp; Embroidery | Newark, NJ</title>
-<meta name="claude:search" content="Website for S&amp;R Decorators, a contract screen printing and embroidery shop in Newark, New Jersey for promo distributors, decorators and clothing brands. Visitors see production floor photos, capacity numbers, free inbound blank shipping, how to ship blanks, contract pricing tables, turnaround and minimums, and a contract-buyer FAQ. Industrial charcoal, white and red design with a square grid.">
+<meta name="claude:search" content="Website for S&amp;R Decorators, a contract screen printing and embroidery shop in Newark, New Jersey for promo distributors, decorators and clothing brands. Visitors see production floor photos, capacity numbers, free inbound blank shipping, how contract orders work, services, art requirements and a contract-buyer FAQ. Industrial charcoal, white and red design with a square grid.">
 <meta name="description" content="Contract screen printing and embroidery in Newark, NJ for promo distributors, decorators and brands. Ship us your blanks. We print, stitch, pack and ship blind on your deadline. Call (973) 732-4671.">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="preload" as="image" href="assets/screen-printing-floor.webp">
@@ -21,12 +21,10 @@
     <nav class="nav" id="nav">
       <a href="#capabilities">Capabilities</a>
       <a href="#how-it-works">How it works</a>
-      <a href="#receiving">Receiving</a>
-      <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a class="btn btn-red" href="#pricing">Get contract pricing</a>
+    <a class="btn btn-red" href="contact.html">Get contract pricing</a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -39,7 +37,7 @@
     <h1>Contract screen printing &amp; embroidery. Built for volume.</h1>
     <p>Send us your blanks. We print, stitch, pack and ship on your deadline.</p>
     <div class="actions">
-      <a class="btn btn-red" href="#pricing">Get contract pricing</a>
+      <a class="btn btn-red" href="contact.html">Get contract pricing</a>
       <a class="btn btn-line" href="tel:+19737324671">Call (973) 732-4671</a>
     </div>
   </div>
@@ -142,28 +140,6 @@
   </div>
 </section>
 
-<!-- RECEIVING -->
-<section id="receiving">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="kick">Receiving</span><h2>How to ship us blanks</h2></div>
-      <p class="lede">Label it right and your job goes straight to production.</p>
-    </div>
-    <div class="recv">
-      <div class="label">
-        <small>Ship to</small>
-        <address>S&amp;R Decorators<br>54 Freeman St<br>Newark, NJ 07105</address>
-        <div class="attn">ATTN: PO #_____<br>CUSTOMER: __________<br>BOX __ OF __</div>
-      </div>
-      <ul class="rules">
-        <li><i>01</i><div><b>Label every box</b><span>PO # + your customer's name + box count (1 of 4). Include a packing list.</span></div></li>
-        <li><i>02</i><div><b>Dock hours</b><span data-k="receiving.dockHours">[Mon–Fri 8am–4pm]</span></div></li>
-        <li><i>03</i><div><b>We count on arrival</b><span>Counted by style, color and size within <span data-k="receiving.countWithin">[1]</span> business day. Shortages and damages emailed to you before we print.</span></div></li>
-        <li><i>04</i><div><b>Overs &amp; spoilage</b><span data-k="receiving.overs">[Overs/spoilage policy]</span></div></li>
-      </ul>
-    </div>
-  </div>
-</section>
 
 <!-- SERVICES FOR DISTRIBUTORS -->
 <section id="services" class="alt">
@@ -186,51 +162,8 @@
   </div>
 </section>
 
-<!-- EQUIPMENT / CAPACITY -->
-<section id="equipment" class="dark">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="kick">Equipment &amp; capacity</span><h2>What's on the floor</h2></div>
-      <p class="lede">Real machines, real counts.</p>
-    </div>
-    <div class="cells" id="equip" style="--n:3"></div>
-  </div>
-</section>
 
-<!-- PRICING -->
-<section id="pricing">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="kick">Contract pricing</span><h2>Clear pricing by quantity</h2></div>
-      <p class="lede">Per piece, your blanks, one location. No surprise fees.</p>
-    </div>
-    <div class="price-top">
-      <div class="tabs" role="tablist" aria-label="Price table">
-        <button role="tab" id="tab-screen" aria-selected="true" aria-controls="priceTable">Screen printing</button>
-        <button role="tab" id="tab-embroidery" aria-selected="false" aria-controls="priceTable">Embroidery</button>
-      </div>
-      <a class="btn btn-dark" id="pdfBtn" href="assets/srdeco-contract-price-sheet.pdf" download>Download price sheet (PDF)</a>
-    </div>
-    <div class="scroll"><table class="price" id="priceTable" role="tabpanel"></table></div>
-    <p class="fine" id="priceNote"></p>
-  </div>
-</section>
 
-<!-- TURNAROUND & MINIMUMS -->
-<section id="turnaround" class="dark">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="kick">Turnaround &amp; minimums</span><h2>Straight answers</h2></div>
-      <p class="lede">Clock starts when blanks are checked in and the proof is approved.</p>
-    </div>
-    <div class="big">
-      <div><div class="num" data-k="turnaround.standard">[X]</div><b>Business days</b><span>Standard turnaround</span></div>
-      <div><div class="num" data-k="turnaround.rush">[X]</div><b>Business days</b><span>Rush. <span data-k="turnaround.rushNote">[Rush fee]</span></span></div>
-      <div><div class="num" data-k="minimums.screen">[X]</div><b>Pieces</b><span>Screen print minimum per design</span></div>
-      <div><div class="num" data-k="minimums.embroidery">[X]</div><b>Pieces</b><span>Embroidery minimum per design</span></div>
-    </div>
-  </div>
-</section>
 
 <!-- ART -->
 <section id="art">
@@ -247,21 +180,6 @@
   </div>
 </section>
 
-<!-- WHO -->
-<section id="who" class="alt">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="kick">Who we work with</span><h2>Built for the trade</h2></div>
-    </div>
-    <div class="who">
-      <div>Promo distributors<small>Your PO, your client, our floor.</small></div>
-      <div>Decorators who outsource<small>Overflow and jobs off your press.</small></div>
-      <div>Clothing brands<small>Production runs on your blanks.</small></div>
-      <div>Uniform companies<small>Embroidered polos, caps, workwear.</small></div>
-      <div>Schools &amp; teams<small>Bulk orders only.</small></div>
-    </div>
-  </div>
-</section>
 
 <!-- OUR FLOOR -->
 <section id="floor">
@@ -317,17 +235,16 @@
       </div>
       <div>
         <h4>Production</h4>
-        <ul><li><a href="index.html#screen-printing">Screen printing</a></li><li><a href="index.html#embroidery">Embroidery</a></li><li><a href="index.html#equipment">Equipment</a></li><li><a href="index.html#pricing">Pricing</a></li></ul>
+        <ul><li><a href="index.html#screen-printing">Screen printing</a></li><li><a href="index.html#embroidery">Embroidery</a></li><li><a href="contact.html">Contact</a></li></ul>
       </div>
       <div>
-        <h4>Receiving</h4>
+        <h4>Address</h4>
         <p>54 Freeman St<br>Newark, NJ 07105</p>
-        <a href="index.html#receiving">Shipping instructions →</a>
       </div>
       <div>
         <h4>Contact</h4>
         <p><a href="tel:+19737324671">(973) 732-4671</a></p>
-        <p><a data-k="email" data-href="mailto" href="#">[quotes@yourdomain.com]</a></p>
+        <p><a data-k="email" data-href="mailto" href="mailto:sales@srdeco.com">sales@srdeco.com</a></p>
       </div>
     </div>
     <div class="legal">© <span id="yr">2026</span> S&amp;R Decorators. All rights reserved.</div>
