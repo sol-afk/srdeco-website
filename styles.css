@@ -291,3 +291,24 @@ footer .brand-foot img { height: 56px; margin: 0; }
   .brand-word { padding-left: 12px; height: 40px; }
   .brand-word b { font-size: 25px; }
 }
+
+/* Quote form */
+.quote { max-width: 880px; border: 1px solid var(--line); border-top: 4px solid var(--red); padding: clamp(24px, 4vw, 48px); background: #fff; }
+.quote-line { font: 700 clamp(24px, 3vw, 34px)/1.5 "Barlow Condensed", sans-serif; color: var(--char); margin: 0 0 14px; }
+.quote-line label { display: inline-block; }
+.quote-line label span, .quote-msg span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.quote-line input { font: inherit; color: var(--red); border: 0; border-bottom: 2px solid var(--char); background: var(--paper); padding: 2px 10px; width: 300px; max-width: 100%; border-radius: 0; }
+.quote-line input:focus { outline: none; border-bottom-color: var(--red); background: #fff6f4; }
+.quote-line input::placeholder { color: #9aa5ae; }
+.quote-msg { display: block; margin: 22px 0 20px; }
+.quote-msg span { position: static; width: auto; height: auto; clip: auto; display: block; font-weight: 700; margin-bottom: 8px; }
+.quote-msg textarea { width: 100%; font: 400 17px/1.5 "Barlow", sans-serif; border: 1px solid var(--line); padding: 12px 14px; border-radius: 0; resize: vertical; }
+.quote-msg textarea:focus { outline: 2px solid var(--red); outline-offset: -1px; }
+.quote .btn { min-width: 180px; }
+.quote-note { display: block; margin-top: 14px; color: #6b7680; }
+.quote-ok { background: #e9f6ec; border-left: 4px solid #2f8a46; padding: 14px 18px; margin-bottom: 22px; font-weight: 600; }
+.hp { position: absolute; left: -9999px; }
+@media (max-width: 560px) { .quote-line label, .quote-line input { display: block; width: 100%; margin: 6px 0; } }
+.quote-line input { width: 260px; }
+#quote { padding-top: 56px; }
+.quote { max-width: 1000px; }
