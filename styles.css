@@ -313,3 +313,4 @@ footer .brand-foot img { height: 56px; margin: 0; }
 #quote { padding-top: 56px; }
 .quote { max-width: 1000px; }
 .quote-err { background: #fdecea; border-left-color: var(--red); }
+@media (max-width: 560px) { .quote-line input { width: 100%; } }
